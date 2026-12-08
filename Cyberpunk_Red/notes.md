@@ -30,6 +30,25 @@ presinct 3
 DT Hustle:
 DT: 6
 
+# 2026-12-08
+gehen den yunktuary besuchen um eine spur zu verfolgen
+das trio ist richtung süden und danach großräumig um den ort nach osten
+oliver braucht ersatzniere für seine tochter würde diese teile tauschen wenn er das dialysegerät nicht mehr braucht
+ein schwarzer trucke  schiebt  ein  anderes  auto vor  sich her
+haben uns die fehlenden teile in einer alten labor/fabrik
+haben die bei greg abgegeben und kriegen dafür  die  infos
+- waren  vor 8 tagen  da
+- haben nach  einer  alten  wetterstation wüsste, liegt zu weit im süden  als  es erreichbar wäre
+- haben nach einer übergroßen satteliten schüssel gefragt und  andere messgeräte gefragt
+- gibt im süd-osten einen solchen ort - hat greg mal bei wirklich gutem wetter gesehen
+- 
+
+
+
+
+
+
+
 # 2026-11-21
 malestrom clubocation hq totentanz in der nördlichen hotzone
 urban legend: skunk, man weiß nicht ober real ist und ob der zu malestrom gehört
