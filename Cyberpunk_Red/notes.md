@@ -30,6 +30,19 @@ presinct 3
 DT Hustle:
 DT: 6
 
+
+# 2026-12-15
+entscheiden uns zum totentanz zu fahren 
+sehen auf dem straßenzug drei fahrzeuge mit personen drauf
+der typ ist als hund draußen
+
+sollen uns vor bow und lady fistkick in acht nehmen
+whimsy mag konfetti
+
+
+
+
+
 # 2026-12-08
 gehen den yunktuary besuchen um eine spur zu verfolgen
 das trio ist richtung süden und danach großräumig um den ort nach osten
@@ -42,11 +55,6 @@ haben die bei greg abgegeben und kriegen dafür  die  infos
 - haben nach einer übergroßen satteliten schüssel gefragt und  andere messgeräte gefragt
 - gibt im süd-osten einen solchen ort - hat greg mal bei wirklich gutem wetter gesehen
 - 
-
-
-
-
-
 
 
 # 2026-11-21
