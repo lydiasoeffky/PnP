@@ -26,9 +26,26 @@ presinct 3
 - werde als Model für Tork im nächsten Monat dabei sein
 - habe von katinka eine einladung zu einer cosplay convention bekommen 
   => ich soll beweisen das ich kleidung nähen kann 
+  
+- Vi kann ich eigtl. immer als Supervisor angeben da sie die "Chefin" unseres Subcontrators ist -> sind offiziell gelistet
+
 
 DT Hustle:
 DT: 6
+
+# 2026-12-22
+haben sleek aus dem totentanz mitgenommen zur alten wetterstation
+
+nicht wirklich deckung auf dem weg zum haupteingang -> kann dadurch ggf gut anfahren oder landen
+gibt allg. wenige winkel und zu viele türen
+
+fallen finden: +2 
+rückzug über liams weg: +1
+
+8 typen sind uns im weg ins gebäude
+
+
+
 
 
 # 2026-12-15
