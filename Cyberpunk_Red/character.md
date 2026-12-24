@@ -75,12 +75,24 @@ tritt meistens in Nigh Clubs auf \
 ## Geschichte
 
 von der großtante aufgenommen nach dem der Rest der Familie in einer Auseinandersetzung mit einer Gang getötet wurde
+aufgenommen bei den Street Queens
+
+
 
 
 ---
 
 
 # Bla
+
+
+## Street Queens
+eine Gang in New Westbrook und Upper Marina um Flowertown herum
+dealt mit Drogen und Sex Work + bietet queeren Menschen (besonders Kinder) Schutz und einen sicheren hafen
+haben während "The Time of the Red" Widerstand gegen die Aufräum Programme organisiert
+zeigen jeden letzten Sonntag im Monat einen queeren Film im Silver Pixel Cloud (drive-in Kino)
+Lieblingsplätze: queere Bars in NC 
+
 
 
 ## Aussehen
