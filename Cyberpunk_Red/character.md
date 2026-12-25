@@ -36,7 +36,7 @@ Touchy????
 ### Seine Schwester
 -> Rockerboy
 **Geschlecht:** weiblich \
-**Alter:** 29 (+2) \
+**Alter:** 29 (+2y) \
 **Sexuelle Orientierung:** lesbisch
 
 **Kulturelle Herkunkft:** Süd Amerika \
@@ -122,6 +122,8 @@ cybereyes mit micro video/image enhance/color shift?????
 
 mr studd???? ???????????
 
+capoeirs
+thai chi???
 
 
 
