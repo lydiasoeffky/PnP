@@ -1,4 +1,4 @@
-# NAME 
+# Finnian Teo Vincente Santos "Kallista"
 
 ## Allgemein
 **Geschlecht:** männlich \
@@ -33,8 +33,8 @@ Touchy????
 
 ## Freunde
 
-### Seine Schwester
--> Rockerboy
+### Naomi Ailani Mariela Santos "ColorTheory"
+
 **Geschlecht:** weiblich \
 **Alter:** 29 (+2y) \
 **Sexuelle Orientierung:** lesbisch
@@ -57,6 +57,7 @@ ist Grafitti Künstlerin
 ## Tragische Liebschaften
 3
 
+
 1: killed in a fight
 2: killed in a fight
 3: mysteriously vanished
@@ -68,7 +69,7 @@ ist Grafitti Künstlerin
 Dancer/Perfomance Artist \
 Meist Solo unterwegs, macht ab und an aber auch mal was mit seiner Schwester zusammen \
 tritt meistens in queeren Night Clubs auf \
-**How is gunning for you?** Ein Rivale der versucht mir dn Rang abzulaufen
+**How is gunning for you?** Ein Rivale der versucht mir den Rang abzulaufen
 
 
 ---
@@ -88,10 +89,14 @@ in der queeren Community kennt ihn der ein oder andere bereits
 seine Schwester und er halten bis heute zusammen wenn es mal an einer Stelle brennen sollte
 wenn sich die Gelegenheit ergibt dann machen er und sie auch Performances zusammen
 
+ist mit 25 bei den Queens ausgezogen um auf eigenen Beinen zu stehen und Platz zu machen für Nachrücker
+hält aber immer noch Kontakt und hilft bei Bedarf
 
 
 
 
+
+-> ist damit eigentlich immer noch ein Ganger???
 
 ---
 
@@ -130,8 +135,73 @@ thrash sambo
 
 
 
+Lenora
+Catina
+Roselynn
+Leanne
+Alvis
+Naomi
 
 
+Finnian
+Caspian
+Jasper
+Lysander
+Eryx
+Kallan
+Alec
+Soren
+
+
+Charlie
+Ocean
+Emerald
+Kamari
+Kit
+Akari
+Linden
+Keegan
+Nova
+Zen
+Onyx
+
+
+
+Psyco
+Burn
+Serum
+Shadow Shark
+Velvet Rage
+Nightshade
+Blade Shadow
+ScreenCrash
+Aces
+Riot
+BiteU
+Doom the System
+Sleepy Atlas
+MissQ
+Tsula
+Lupus
+DancingQueen
+BitterSweetLust
+Flux
+Prince of Destruction
+RainySunshine
+
+
+Santos
+Blackwood
+Hawthorne
+Lindqvist
+Moore
+Lee
+Casas
+Huerta
+Francisco
+De la Cruz
+Vela 
+Rey
 
 
 
